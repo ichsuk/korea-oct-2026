@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>코스모스 들판 — 10월 한국</title><meta name="description" content="분홍빛 코스모스 들판."><meta property="og:type" content="article"><meta property="og:title" content="코스모스 들판 — 10월 한국"><meta property="og:description" content="분홍빛 코스모스 들판."><meta property="og:image" content="thumb/D3_cosmos_01.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#16212b"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#16212b;--paper:#faf8f3;--card:#fff;--sea:#1d5b86;--terra:#c2673a;--muted:#6d7d88;--line:#e2dbcc}
+body{background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.top{position:sticky;top:0;z-index:50;background:rgba(250,248,243,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1500px;margin:0 auto;padding:.6rem 4vw;display:flex;align-items:center;gap:.4rem;overflow-x:auto;scrollbar-width:none}
+.top .in::-webkit-scrollbar{display:none}
+.top a{text-decoration:none;color:var(--muted);font-size:.84rem;font-weight:600;padding:.4rem .75rem;border-radius:999px;white-space:nowrap}
+.top a:hover{background:#eee7d9;color:var(--ink)}
+.top a.home{color:var(--terra);font-weight:800}
+.top a.on{background:var(--ink);color:#fff}
+.wrap{max-width:1500px;margin:0 auto;padding:0 4vw}
+.crumb{font-size:.8rem;color:var(--muted);padding:2.2rem 0 .5rem;letter-spacing:.02em}
+.crumb a{text-decoration:none;border-bottom:1px solid var(--line)}
+h1.pt{font-size:clamp(1.8rem,4.2vw,3rem);font-weight:800;letter-spacing:-.02em;margin:.1rem 0 .7rem}
+.blurb{max-width:720px;color:#50606c;font-size:1.02rem;margin-bottom:.5rem}
+.cnt{font-size:.8rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;margin-bottom:2.2rem}
+.info{max-width:860px;border:1px solid var(--line);border-radius:12px;padding:1.4rem 1.5rem;margin:0 0 2.2rem;background:#fbf9f4}
+.info h2{font-size:1.05rem;font-weight:800;letter-spacing:-.01em;margin:0 0 .9rem}
+.info dl{display:grid;grid-template-columns:5.5rem 1fr;gap:.42rem .9rem;margin:0 0 1.1rem;font-size:.92rem}
+.info dt{color:var(--muted);font-weight:600}
+.info dd{margin:0;color:#3d4a54}
+.info h3{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:1.1rem 0 .5rem;font-weight:700}
+.info ul{margin:0;padding-left:1.05rem;font-size:.92rem;color:#3d4a54}
+.info ul li{margin:.3rem 0;line-height:1.55}
+.info .mi{margin:.45rem 0;font-size:.92rem;color:#3d4a54;line-height:1.55}
+.info .mi b{color:var(--ink)}
+.info .ate{margin-top:1.1rem;padding-top:.9rem;border-top:1px solid var(--line);font-size:.92rem;color:var(--ink);font-weight:600}
+@media(max-width:560px){.info dl{grid-template-columns:1fr;gap:.1rem .5rem}.info dt{margin-top:.5rem}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:11px;padding-bottom:3rem}
+figure{margin:0;position:relative;overflow:hidden;border-radius:9px;background:#e8e2d6;cursor:zoom-in;aspect-ratio:4/3}
+figure.p{aspect-ratio:3/4}
+figure img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.2,.7,.3,1)}
+figure:hover img{transform:scale(1.05)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:18px;padding-bottom:4rem}
+.card{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:.22s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(20,30,40,.12)}
+.card .ph{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:2px;height:210px;background:#ddd}
+.card .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.card .ph img:first-child{grid-row:span 2}
+.card .tx{padding:.85rem 1rem 1.05rem}
+.card .tx h3{font-size:1.08rem;font-weight:700;letter-spacing:-.01em}
+.card .tx p{font-size:.86rem;color:var(--muted);margin-top:.3rem;line-height:1.55;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .tx .n{font-size:.74rem;color:var(--terra);font-weight:700;letter-spacing:.08em;margin-top:.5rem}
+.dayhead{padding:2.5rem 0 1.8rem;border-top:1px solid var(--line)}
+.dayhead .dt{font-size:.76rem;letter-spacing:.2em;color:var(--terra);font-weight:700}
+.dayhead h2{font-size:clamp(1.4rem,3vw,2rem);font-weight:800;margin:.35rem 0 .2rem;letter-spacing:-.015em}
+.dayhead a.more{font-size:.84rem;color:var(--sea);text-decoration:none;font-weight:600}
+footer{margin-top:4vh;padding:4vh 4vw 6vh;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:.86rem}
+#lb{position:fixed;inset:0;background:rgba(8,12,16,.97);z-index:100;display:none;align-items:center;justify-content:center;flex-direction:column}
+#lb.on{display:flex}
+#lb img{max-width:94vw;max-height:84vh;object-fit:contain;border-radius:3px}
+#lbn{color:#9aa;margin-top:.9rem;font-size:.82rem;letter-spacing:.08em}
+#lbx{position:absolute;top:14px;right:22px;color:#fff;font-size:2.1rem;cursor:pointer;opacity:.7;line-height:1}
+.nv{position:absolute;top:50%;transform:translateY(-50%);color:#fff;font-size:2.6rem;cursor:pointer;opacity:.45;padding:1rem;user-select:none}
+.nv:hover{opacity:1}#pv{left:1vw}#nx{right:1vw}
+@media(max-width:640px){.grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:6px}.cards{grid-template-columns:1fr}}
+</style></head><body>
+<div class="top"><div class="in"><a class="home" href="index.html">10월 한국</a><a class="" href="d2.html">10.4</a><a class="on" href="d3.html">10.5</a><a class="" href="d4.html">10.6</a><a class="" href="d5.html">10.7</a><a class="" href="d6.html">10.9</a><a class="" href="d7.html">10.10</a><a class="" href="d8.html">10.11</a><a class="" href="d9.html">10.15</a><a class="" href="d10.html">10.25</a><a class="" href="d11.html">10.26</a><a class="" href="d12.html">10.27</a><a class="" href="places.html">주제별</a></div></div>
+<div class="wrap"><div class="crumb"><a href="index.html">전체</a> › <a href="d3.html">10월 5일 · 충주 — 코스모스와 중앙탑</a> › <a href="places.html#nature">가을 들판</a> › 코스모스 들판</div>
+<h1 class="pt">코스모스 들판</h1>
+<p class="blurb">분홍빛 코스모스 들판.</p>
+<div class="cnt">10월 5일 · 사진 7장</div><div class="grid">
+<figure data-src="gal/D3_cosmos_01.jpg"><img loading="lazy" src="thumb/D3_cosmos_01.jpg" alt="코스모스 들판"></figure>
+<figure data-src="gal/D3_cosmos_02.jpg"><img loading="lazy" src="thumb/D3_cosmos_02.jpg" alt="코스모스 들판"></figure>
+<figure data-src="gal/D3_cosmos_03.jpg"><img loading="lazy" src="thumb/D3_cosmos_03.jpg" alt="코스모스 들판"></figure>
+<figure data-src="gal/D3_cosmos_04.jpg"><img loading="lazy" src="thumb/D3_cosmos_04.jpg" alt="코스모스 들판"></figure>
+<figure data-src="gal/D3_cosmos_05.jpg"><img loading="lazy" src="thumb/D3_cosmos_05.jpg" alt="코스모스 들판"></figure>
+<figure data-src="gal/D3_cosmos_06.jpg"><img loading="lazy" src="thumb/D3_cosmos_06.jpg" alt="코스모스 들판"></figure>
+<figure data-src="gal/D3_cosmos_07.jpg"><img loading="lazy" src="thumb/D3_cosmos_07.jpg" alt="코스모스 들판"></figure>
+</div></div><footer>10월 한국 · 코스모스 들판</footer>
+<div id="lb"><span id="lbx">&times;</span><span class="nv" id="pv">&#8249;</span><span class="nv" id="nx">&#8250;</span><img id="lbi" src=""><div id="lbn"></div></div>
+<script>
+const figs=[...document.querySelectorAll('figure[data-src]')];let cur=0;
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbn=document.getElementById('lbn');
+function show(i){cur=(i+figs.length)%figs.length;lbi.src=figs[cur].dataset.src;lbn.textContent=(cur+1)+' / '+figs.length;lb.classList.add('on');document.body.style.overflow='hidden';}
+function hide(){lb.classList.remove('on');document.body.style.overflow='';}
+figs.forEach((f,i)=>f.addEventListener('click',()=>show(i)));
+document.getElementById('lbx').onclick=hide;
+document.getElementById('pv').onclick=e=>{e.stopPropagation();show(cur-1)};
+document.getElementById('nx').onclick=e=>{e.stopPropagation();show(cur+1)};
+lb.addEventListener('click',e=>{if(e.target===lb||e.target===lbi)hide()});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;
+ if(e.key==='Escape')hide();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);});
+</script></body></html>
